@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyCalculator</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="calculator">
+        <div><input type="text" id="inputBox" placeholder="0"></div>
+        <div class="button">
+        <div>
+            <button onclick="resetVal()" class="allclear">AC</button>
+            <button onclick="removeLast()" class="delete">DEL</button>
+            <button onclick="printVal('%')" class="operator">%</button>
+            <button onclick="printVal('/')"class="operator">÷</button>
+        </div>
+        <div>
+            <button onclick="printVal('7')">7</button>
+            <button onclick="printVal('8')">8</button>
+            <button onclick="printVal('9')">9</button>
+            <button onclick="printVal('*')"class="operator">x</button>
+        </div>
+        <div>
+            <button onclick="printVal('4')">4</button>
+            <button onclick="printVal('5')">5</button>
+            <button onclick="printVal('6')">6</button>
+            <button onclick="printVal('-')"class="operator">-</button>
+        </div>
+        <div>
+            <button onclick="printVal('1')">1</button>
+            <button onclick="printVal('2')">2</button>
+            <button onclick="printVal('3')">3</button>
+            <button onclick="printVal('+')"class="operator">+</button>
+        </div>
+        <div>
+            <button onclick="printVal('00')">00</button>
+            <button onclick="printVal('0')">0</button>
+            <button onclick="printVal('.')">.</button>
+            <button onclick="calculate()"class="operator">=</button>
+        </div>
+        </div>
+    </div>
+    <script src="script.js">
+
+    </script>
+</body>
+
+</html>
